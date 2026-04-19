@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book your trip</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-color: rgb(234, 209, 179);
+            font-family: Verdana, Arial;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        h1, h3 {
+            color: #102829;
+        }
+
+        nav {
+            padding: 20px;
+            position: absolute;
+            gap: 60px;
+            width: 100%;
+        }
+
+        nav a {
+            color: #0b3d5c;
+            margin: 58px;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        .font{
+            text-align: center;
+            
+        }
+
+        section h4{
+            font-style: italic;
+        }
+
+        table, th, td {
+            width: 100%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            border: 1px solid #102829;
+            padding: 7px;
+            text-align: center;
+            background-color: rgb(234, 209, 179);
+        }
+
+        table th {
+            background-color: #102829;
+            color: white;
+        }
+
+        footer {
+            background-color: #102829;
+            color: white;
+            text-align: left;
+            padding: 10px;
+            font-size: 12px;
+        }
+        footer h2,p{
+            margin: 5px;
+        }
+
+        /* FLEX LAYOUT */
+        .content{
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .table-container{
+            flex: 2;
+            font-size: 20px;
+        }
+
+        .ad-banner img{
+            width: 250px;
+            height: 600px;
+            padding: 15px;
+        }
+
+    /* MOBILE VIEW */
+@media (max-width: 768px) {
+    /* NAVBAR */
+    nav {
+        position: static;
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    /* HERO TEXT (Home page) */
+    .hero h1 {
+        font-size: 50px;
+        padding-top: 200px;
+    }
+
+    /* PLACES (Home page) */
+    .place {
+        display: block;
+        margin: 20px auto;
+    }
+
+    /* IMAGES */
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* BOOK PAGE FLEX FIX */
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ad-banner img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* TABLE TEXT */
+    table {
+        font-size: 14px;
+    }
+
+    /* GENERAL TEXT */
+    p {
+        font-size: 16px;
+    }
+    }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="explore_destinations.html">Explore Destinations</a>
+    <a href="book_your_trip.html">Book your trip</a>
+    <a href="about.html">About</a>
+</nav>
+<br><br><br><br><br>
+<section class="font">
+    <h1>Book your trip</h1>
+    <h4>Plan your dream vacation with us.</h4>
+</section>
+
+<div class="content">
+
+    <!-- LEFT BANNER -->
+    <div class="ad-banner">
+        <img src="Ad.jpg" alt="Ad">
+    </div>
+
+    <!-- CENTER TABLES -->
+    <div class="table-container">
+
+        <table>
+            <tr>
+                <th>Trips</th>
+                <th>Days</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td rowspan="3">Paris</td>
+                <td>5</td>
+                <td>$1200</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>$600</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>$1800</td>
+            </tr>
+        </table>
+
+        <table>
+            <tr>
+                <th>Trips</th>
+                <th>Days</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Bali</td>
+                <td>7</td>
+                <td>$10000</td>
+            </tr>
+        </table>
+
+        <table>
+            <tr>
+                <th>Trips</th>
+                <th>Days</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Dubai</td>
+                <td>4</td>
+                <td>$800</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>$1200</td>
+            </tr>
+        </table>
+
+        <table>
+            <tr>
+                <th>Trips</th>
+                <th>Days</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Rome</td>
+                <td>5</td>
+                <td>$5000</td>
+            </tr>
+        </table>
+
+        <table>
+            <tr>
+                <th>Trips</th>
+                <th>Days</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Tokyo</td>
+                <td>7</td>
+                <td>$4000</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>$1500</td>
+            </tr>
+        </table>
+
+        <table>
+            <tr>
+                <th>Trips</th>
+                <th>Days</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>New York</td>
+                <td>5</td>
+                <td>$7000</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <!-- RIGHT BANNER -->
+    <div class="ad-banner">
+        <img src="Ad.jpg" alt="Ad">
+    </div>
+
+</div>
+
+
+  <form style="max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; border: 1px solid #129c9f;
+  background-color:#5f9ea0;padding: 25px">
+
+    <h2>Personal Information</h2>
+  
+    <label for="name">Full Name</label>
+    <input id="name" type="text" placeholder="Enter your full name" required>
+  
+    <label for="email">Email Address</label>
+    <input id="email" type="email" placeholder="Enter your email" required>
+  
+    <label for="phone">Phone Number</label>
+    <input id="phone" type="tel" placeholder="Enter your phone number">
+  
+    <label for="country">Country of Residence</label>
+    <input id="country" type="text" placeholder="Enter your country">
+  
+    <h2>Trip Details</h2>
+  
+    <label for="destination">Destination</label>
+    <input id="destination" type="text" placeholder="Where would you like to go?" required>
+  
+  
+    <label for="start">Travel Start Date</label>
+    <input id="start" type="date">
+  
+    <label for="end">Travel End Date</label>
+    <input id="end" type="date">
+  
+    <label for="travelers">Number of Travelers</label>
+    <input id="travelers" type="number" min="1" placeholder="e.g. 2">
+  
+    <label for="duration">Trip Duration (Days)</label>
+    <input id="duration" type="number" min="1" placeholder="e.g. 7">
+  
+    <h2>Travel Preferences</h2>
+  
+    <label for="budget">Budget Range</label>
+    <select id="budget">
+      <option>Select Budget</option>
+      <option>$500 - $1000</option>
+      <option>$1000 - $3000</option>
+      <option>$3000 - $5000</option>
+      <option>$5000+</option>
+    </select>
+  
+    <label for="stay">Accommodation Type</label>
+    <select id="stay">
+      <option>Choose Option</option>
+      <option>Hotel</option>
+      <option>Resort</option>
+      <option>Villa</option>
+      <option>Hostel</option>
+    </select>
+  
+
+  
+    <h2>Special Requests</h2>
+
+      <textarea rows="5" placeholder="Tell us about any special requests..."></textarea>
+
+      <label><input type="checkbox" required> I agree to the Terms & Conditions</label>
+    <label><input type="checkbox"> I would like to receive offers and updates</label>
+  
+    <button type="submit">Submit Booking</button>
+  
+</form>
+<br><br>
+
+<footer>
+        <h2>Ryoko</h2>
+        <p>Your trusted travel partner for amazing destinations worldwide.</p>
+        <br>
+        <p><b>Phone:</b> +91 98765 43210</p>
+        <p><b>Email:</b> info@travelworld.com</p>
+        <br>
+        <p>Follow us: Instagram | Facebook | Twitter</p>
+        <br>
+        <p>© 2026 TravelWorld. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

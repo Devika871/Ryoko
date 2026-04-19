@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            background-color: rgb(234, 209, 179);
+            font-family: Verdana,Arial;
+            margin: 0px;
+            padding: 0px;
+
+        }
+
+        h1, h3 {
+            color: #102829;
+        }
+
+        nav {
+            padding: 20px;
+            position: absolute;
+            gap: 60px;
+            width: 100%;
+        }
+
+        nav a {
+            color: #0b3d5c;
+            margin: 58px;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        section {
+            padding: 5px;
+            text-align: center;
+        }
+
+        section img{
+            align-self: left;
+        }
+
+        table, th, td {
+            border: 2px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+        }
+
+
+        .hero {
+            margin: 0px;
+            padding: 0px;
+            background-image: url(travel.png);
+            width: 100%;
+            height: 500px;   /* You can change height */
+            object-fit: cover;
+            background-size: cover;
+            text-align: center;
+
+        }
+        .hero h1{
+            font-family: Montserrat, sans-serif;
+            font-weight: 300;
+            margin: 0px;
+            padding-top: 360px;
+            font-size: 150px;
+            color: white;
+        }
+        .places a{
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .place {
+            display: inline-block;
+            margin: 30px;
+            text-align: center;
+        }
+        footer {
+            background-color: #102829;
+            color: white;
+            text-align: left;
+            padding: 10px;
+            font-size:12px;
+        }
+        section p {
+            margin: 5px;
+            font-size: 20px;
+        }
+
+    /* MOBILE VIEW */
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    nav {
+        position: static;
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    /* HERO TEXT (Home page) */
+    .hero h1 {
+        font-size: 50px;
+        padding-top: 200px;
+    }
+
+    /* PLACES (Home page) */
+    .place {
+        display: block;
+        margin: 20px auto;
+    }
+
+    /* IMAGES */
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* BOOK PAGE FLEX FIX */
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ad-banner img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* TABLE TEXT */
+    table {
+        font-size: 14px;
+    }
+
+    /* GENERAL TEXT */
+    p {
+        font-size: 16px;
+    }
+    }
+    </style>
+
+</head>
+
+<body>
+
+     <nav>
+         <a href="index.html">Home</a>
+         <a href="explore_destinations.html">Explore Destinations</a>
+         <a href="book_your_trip.html">Book your trip</a>
+         <a href="about.html">About</a>
+    </nav>
+
+<div class="hero">
+        <h1>RYOKO</h1>
+    </div>
+
+    <!-- Home -->
+    <section id="home">
+        <h1><b>Explore The World Without Limits</b></h1>
+        <p>Travel isn't just about visiting places it's about
+            collecting moments that stays with you for life</p>
+    </section>
+
+<section class="places">
+    <div class="place">
+    <a href="explore_destinations.html">
+    <img src="paris.jpg" alt="Travel Image" height="300" width="250">
+        <h3>Paris</h3>
+    </a></div>
+    <div class="place">
+    <a href="explore_destinations.html">
+    <img src="bali.png" alt="Travel Image" height="300" width="250">
+        <h3>Bali</h3>
+    </a></div>
+    <div class="place">
+    <a href="explore_destinations.html">
+    <img src="dubai.png" alt="Travel Image" height="300" width="250">
+        <h3>Dubai</h3>
+    </a></div>
+    <div class="place">
+    <a href="explore_destinations.html">
+    <img src="rome.png" alt="Travel Image" height="300" width="250">
+        <h3>Rome</h3>
+    </a></div>
+    <div class="place">
+    <a href="explore_destinations.html">
+    <img src="tokyo.png" alt="Travel Image" height="300" width="250">
+        <h3>Tokyo</h3>
+    </a></div>
+    <div class="place">
+    <a href="explore_destinations.html">
+    <img src="new york.png" alt="Travel Image" height="300" width="250">
+        <h3>New york</h3>
+    </a></div>
+</section>
+
+    <footer>
+        <h2>Ryoko</h2>
+        <p>Your trusted travel partner for amazing destinations worldwide.</p>
+        <br>
+        <p><b>Phone:</b> +91 98765 43210</p>
+        <p><b>Email:</b> info@travelworld.com</p>
+        <br>
+        <p>Follow us: Instagram | Facebook | Twitter</p>
+        <br>
+        <p>© 2026 TravelWorld. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
